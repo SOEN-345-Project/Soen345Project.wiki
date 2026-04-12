@@ -12,7 +12,7 @@
 
 ## US1.1
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/2">AT-1.1</a>.</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/775fbbfd-7a24-4b58-aa44-d957083c1695" width="1200" />
 
 ## US1.2
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/3">AT-1.2</a>.</p>
