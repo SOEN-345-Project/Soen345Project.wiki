@@ -3,7 +3,7 @@
 - [US-2.1 View Events List](#us21)
 - [US-2.2 Search Events](#us22)
 - [US-2.3 Filter Events](#us23)
-- [US-3.1/US3.3 Ticket Reservation/Receive Confirmation](#us31)
+- [US-3.1/US3.3 Ticket Reservation/Receive Confirmation](#us31/us33)
 - [US-3.2 Cancel Reservation](#us32)
 - [US-4.1 Add Event](#us41)
 - [US-4.2 Edit Event](#us42)
