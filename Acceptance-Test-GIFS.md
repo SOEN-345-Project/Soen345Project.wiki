@@ -31,7 +31,7 @@
 
 ## US3.1/US3.3
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/9">AT-3.1</a>.</p>
-<img src="https://github.com/user-attachments/assets/28d3362a-11b9-4bd4-bd69-d321a74feb0b" width="1200" />
+<img src="https://github.com/user-attachments/assets/8bef48d0-273c-40a8-9e88-d5a122845929" width="1200" />
 
 ## US3.2
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/10">AT-3.2</a>.</p>
