@@ -28,7 +28,7 @@
 
 ## US2.3
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/7">AT-2.3</a>.</p>
-<img src="(https://github.com/user-attachments/assets/d0730ffb-ec8c-420f-ba5a-172f2b222105" width="1200" />
+<img src="https://github.com/user-attachments/assets/d0730ffb-ec8c-420f-ba5a-172f2b222105" width="1200" />
 
 ## US3.1
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/9">AT-3.1</a>.</p>
