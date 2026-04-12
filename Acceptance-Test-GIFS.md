@@ -12,11 +12,11 @@
 
 ## US1.1
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/2">AT-1.1</a>.</p>
-<img src="https://github.com/user-attachments/assets/775fbbfd-7a24-4b58-aa44-d957083c1695" width="1200" />
+<img src="" width="1200" />
 
 ## US1.2
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/3">AT-1.2</a>.</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/84f02b9b-78a5-4bee-bb4f-ea963b5dcb2d" width="1200" />
 
 ## US2.1
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/5">AT-2.1</a>.</p>
