@@ -39,7 +39,7 @@
 
 ## US4.1
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/13">AT-4.1</a>.</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/f05bbe6f-2b18-48ab-b235-b6f371ab74dc" width="1200" />
 
 ## US4.2
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/14">AT-4.2</a>.</p>
@@ -47,4 +47,4 @@
 
 ## US4.3
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/15">AT-4.3</a>.</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/a45464ff-c95f-4f1b-8497-55c09a57cca5" width="1200" />
