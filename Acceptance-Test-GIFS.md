@@ -3,9 +3,8 @@
 - [US-2.1 View Events List](#us21)
 - [US-2.2 Search Events](#us22)
 - [US-2.3 Filter Events](#us23)
-- [US-3.1 Ticket Reservation](#us31)
+- [US-3.1/US3.3 Ticket Reservation/Receive Confirmation](#us31)
 - [US-3.2 Cancel Reservation](#us32)
-- [US-3.3 Receive Confirmation](#us33)
 - [US-4.1 Add Event](#us41)
 - [US-4.2 Edit Event](#us42)
 - [US-4.3 Cancel Event](#us43)
@@ -30,16 +29,12 @@
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/7">AT-2.3</a>.</p>
 <img src="https://github.com/user-attachments/assets/d0730ffb-ec8c-420f-ba5a-172f2b222105" width="1200" />
 
-## US3.1
+## US3.1/US3.3
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/9">AT-3.1</a>.</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/28d3362a-11b9-4bd4-bd69-d321a74feb0b" width="1200" />
 
 ## US3.2
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/10">AT-3.2</a>.</p>
-<img src="" width="1200" />
-
-## US3.3
-<p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/11">AT-3.3</a>.</p>
 <img src="" width="1200" />
 
 ## US4.1
