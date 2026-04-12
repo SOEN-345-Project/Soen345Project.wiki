@@ -31,7 +31,10 @@
 
 ## US3.1/US3.3
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/9">AT-3.1</a>.</p>
+<p>Success</p>
 <img src="https://github.com/user-attachments/assets/8bef48d0-273c-40a8-9e88-d5a122845929" width="1200" />
+<p>Sold out:</p>
+<img src="https://github.com/user-attachments/assets/4976d4ff-e289-4fb9-9d4f-0f9f61bed935" width="1200" />
 
 ## US3.2
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/10">AT-3.2</a>.</p>
@@ -43,7 +46,7 @@
 
 ## US4.2
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/14">AT-4.2</a>.</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/c6b0a304-3c00-401f-9192-e87849cd5f1f" width="1200" />
 
 ## US4.3
 <p>Links to <a href="https://github.com/Alvin-11/Soen345Project/issues/15">AT-4.3</a>.</p>
