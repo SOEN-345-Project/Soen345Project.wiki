@@ -5,6 +5,8 @@
 # Architecture Diagram
 
 # Database Design Diagram
+![Uploading Database_design(ER_Diagram).drawio.png…]()
+
 
 # Use Case Diagram
 
