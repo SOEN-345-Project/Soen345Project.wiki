@@ -1,2 +1,2 @@
 Welcome to the Soen345Project wiki!
-Check out the Acceptance test videos and the diagrams section.
+Check out the [Acceptance Tests](https://github.com/SOEN-345-Project/Soen345Project/wiki/Acceptance-Test-GIFS) and [the diagrams section](https://github.com/SOEN-345-Project/Soen345Project/wiki/Diagrams).
